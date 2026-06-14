@@ -1592,16 +1592,9 @@ export default function App() {
         </section>
       </main>
 
-      <footer className="mt-16 border-t border-slate-200 bg-white py-8 px-6 text-center text-slate-400 text-[10px] font-bold">
-        <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="text-left">
-            <h4 className="font-fredoka text-slate-700 text-sm">Ishwari Academy Kids</h4>
-            <p className="text-slate-400 font-medium mt-0.5">COPPA Compliant • Kid-Safe Content • No Ads</p>
-          </div>
-          <p className="text-slate-400 font-medium md:text-right">
-            © 2026 Ishwari Academy. All rights reserved. <br />
-            Built with React, Tailwind CSS, & Framer Motion.
-          </p>
+      <footer className="mt-16 border-t border-slate-200 bg-white py-8 px-6 text-center">
+        <div className="max-w-4xl mx-auto">
+          <p className="text-slate-700 font-bold uppercase">MADE BY OJAS BAITULE</p>
         </div>
       </footer>
     </div>
