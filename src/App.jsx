@@ -640,7 +640,7 @@ export default function App() {
           </div>
           <div className="text-left">
             <h1 className="text-xl font-fredoka tracking-tight text-slate-800 m-0">
-              Iswari Academy Kids
+              Ishwari Academy Kids
             </h1>
             <p className="text-[10px] text-slate-400 font-bold tracking-widest uppercase">
               "Learn, Play, Grow!"
@@ -1595,11 +1595,11 @@ export default function App() {
       <footer className="mt-16 border-t border-slate-200 bg-white py-8 px-6 text-center text-slate-400 text-[10px] font-bold">
         <div className="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-left">
-            <h4 className="font-fredoka text-slate-700 text-sm">Iswari Academy Kids</h4>
+            <h4 className="font-fredoka text-slate-700 text-sm">Ishwari Academy Kids</h4>
             <p className="text-slate-400 font-medium mt-0.5">COPPA Compliant • Kid-Safe Content • No Ads</p>
           </div>
           <p className="text-slate-400 font-medium md:text-right">
-            © 2026 Iswari Academy. All rights reserved. <br />
+            © 2026 Ishwari Academy. All rights reserved. <br />
             Built with React, Tailwind CSS, & Framer Motion.
           </p>
         </div>

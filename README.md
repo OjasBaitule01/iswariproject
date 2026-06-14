@@ -1,6 +1,8 @@
-# React + Vite
+Ishwari Academy Kids
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Repository: https://github.com/OjasBaitule01/iswariproject
+
+This project is "Ishwari Academy Kids", an interactive learning platform for children built with React and Vite. This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
 
