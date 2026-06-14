@@ -642,8 +642,8 @@ export default function App() {
             <h1 className="text-xl font-fredoka tracking-tight text-slate-800 m-0">
               Ishwari Academy Kids
             </h1>
-            <p className="text-[10px] text-slate-400 font-bold tracking-widest uppercase">
-              "Learn, Play, Grow!"
+            <p className="text-[10px] text-slate-700 font-bold tracking-widest uppercase">
+              MADE BY OJAS BAITULE
             </p>
           </div>
         </div>
